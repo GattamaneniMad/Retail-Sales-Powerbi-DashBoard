@@ -86,6 +86,17 @@ This page helps understand customer value and operational logistics efficiency.
 * `Project1.xlsx` – Source dataset used for analysis
 
 ---
+## Dashboard Preview
+
+### Executive Overview
+![Executive Overview](page1_overview.png)
+
+### Product Performance Analysis
+![Product Analysis](page2_product_analysis.png)
+
+### Customer & Shipping Insights
+![Customer Insights](page3_customer_insights.png)
+
 
 ## Author
 
